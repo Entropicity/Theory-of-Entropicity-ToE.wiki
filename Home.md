@@ -1,9 +1,9 @@
 Welcome to the Theory-of-Entropicity-ToE wiki!
-This is the Canonical Archive of the Theory of Entropicity (ToE)
+This is the GitHub Wiki Canonical Archive of the Theory of Entropicity (ToE)
 
 
 # Einstein's Deep Insight on the Second Law of Thermodynamics as Foundation for the Theory of Entropicity (ToE)
-The Theory of Entropicity (ToE), formulated by researcher John Onimisi Obidi and developed extensively through 2025, proposes a radical reformulation of fundamental physics in which entropy is treated as the ontological substrate of reality.
+The Theory of Entropicity (ToE), formulated by researcher **John Onimisi Obidi** and developed extensively through 2025, proposes a radical reformulation of fundamental physics in which entropy is treated as the ontological substrate of reality.
 
 ## Preface: Core Premise of the Theory (Late‑2025 Summary)
 ### 1. Entropy as a Fundamental Field

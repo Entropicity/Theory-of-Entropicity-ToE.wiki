@@ -21,7 +21,7 @@ quantifies uncertainty in a probability distribution, while the Einstein–Hilbe
 
 $S_{\rm EH} = \frac{1}{16\pi G} \int d^4x \sqrt{-g}\, R$,
 
-encodes the dynamics of spacetime curvature. The Theory of Entropicity (ToE) [1, 2, 3] dissolves this divide by positing that entropy is ontological, not merely epistemic. In ToE, the probability distribution p(x) over a configuration manifold is not a state of knowledge but a real physical field—the entropic field \phi(x)—whose variations constitute the fundamental substance of the universe.
+encodes the dynamics of spacetime curvature. The Theory of Entropicity (ToE) [1, 2, 3] dissolves this divide by positing that entropy is ontological, not merely epistemic. In ToE, the probability distribution p(x) over a configuration manifold is not a state of knowledge but a real physical field—the entropic field $\phi(x)$—whose variations constitute the fundamental substance of the universe.
 
 Previous Letters in this series have established the kinematical framework of ToE (Letter I), the Master Entropic Equation (Letter IIA), the No‑Rush Theorem (Letter IIB), and the emergence of quantum mechanics from entropic distinguishability (Letter IID). The present Letter, IIF, delivers the missing dynamical cornerstone: a rigorous derivation of the Obidi Action directly from Shannon entropy, via the tools of information geometry. We demonstrate that the action functional governing all physical dynamics can be constructed from two primitive ingredients—Shannon entropy and the Fisher information metric—without any additional postulates.
 
@@ -34,7 +34,7 @@ Throughout we work on a D-dimensional manifold $\mathcal{M}$ with Lorentzian met
 
 2.1 Continuous Shannon entropy
 
-Shannon’s entropy for a discrete probability distribution $\{p_i\}$ is $H = -\sum_i p_i \ln p_i$. Its natural continuum analog on a Riemannian or Lorentzian manifold $(\mathcal{M}$, g) with volume element $dV = \sqrt{-g}\, d^Dx$ is
+Shannon’s entropy for a discrete probability distribution $\{p_i\}$ is $H = -\sum_i p_i \ln p_i$. Its natural continuum analog on a Riemannian or Lorentzian manifold ($\mathcal{M}, g$) with volume element $dV = \sqrt{-g}\, d^Dx$ is
 
 $H[p] = -\int_{\mathcal{M}} p(x) \ln p(x) \, \sqrt{-g}\, d^Dx,
 \tag{1}$

@@ -82,7 +82,7 @@ $G_{ij}(\theta) = \int p(x;\theta)\, \frac{\partial \ln p}{\partial\theta^i} \fr
 
 In the field‑theoretic setting, the “parameters” are the values of the field $\phi(x)$ at each point, and the metric on the infinite‑dimensional space of distributions reduces to a local kinetic term. With $p = e^{-\phi}$, we have $\ln p = -\phi$, and the gradient of the log‑probability becomes the gradient of the entropic field. The Fisher information density therefore gives rise to the simplest scalar built from derivatives of $\phi$:
 
-$\mathcal{L}_{\rm kin} = \frac{\beta}{2} \, g^{\mu\nu} \partial_\mu \phi\, \partial_\nu \phi = \frac{\beta}{2} \nabla_\mu \phi \nabla^\mu \phi,\tag{5}$
+$K=\mathcal{L}_{\rm kin} = \frac{\beta}{2} \, g^{\mu\nu} \partial_\mu \phi\, \partial_\nu \phi = \frac{\beta}{2} \nabla_\mu \phi \nabla^\mu \phi,\tag{5}$
 
 where $\beta$ is another positive constant with dimensions $(\text{length})^{2-D}$. This is precisely the standard kinetic term for a scalar field, but its origin is entirely information‑geometric.
 

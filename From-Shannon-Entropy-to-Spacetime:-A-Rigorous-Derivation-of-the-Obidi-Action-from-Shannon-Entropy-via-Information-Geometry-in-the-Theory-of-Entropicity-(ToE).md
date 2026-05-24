@@ -78,7 +78,7 @@ Thus, Shannon entropy itself supplies the potential term of the universal action
 
 Information geometry endows the space of probability distributions with a Riemannian structure—the Fisher–Rao metric [4]. For a parametric family $p(x; \theta)$, the metric is
 
-$G_{ij}(\theta) = \int p(x;\theta)\, \frac{\partial \ln p}{\partial\theta^i} \frac{\partial \ln p}{\partial\theta^j} \, \sqrt{-g}\, d^Dx.$
+$G_{ij}(\theta) = \int p(x;\theta)\, \frac{\partial \ln p}{\partial\theta^i} \frac{\partial \ln p}{\partial\theta^j} \, \sqrt{-g}\, d^Dx$.
 
 In the field‑theoretic setting, the “parameters” are the values of the field $\phi(x)$ at each point, and the metric on the infinite‑dimensional space of distributions reduces to a local kinetic term. With $p = e^{-\phi}$, we have $\ln p = -\phi$, and the gradient of the log‑probability becomes the gradient of the entropic field. The Fisher information density therefore gives rise to the simplest scalar built from derivatives of $\phi$:
 

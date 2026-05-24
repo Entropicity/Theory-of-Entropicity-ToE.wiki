@@ -8,18 +8,18 @@ Theory of Entropicity (ToE)
 
 Abstract
 
-The Theory of Entropicity (ToE) elevates Shannon entropy from an epistemic measure to an ontological field whose dynamics underlie both quantum matter and classical spacetime. In this Letter we provide a rigorous, step‑by‑step derivation of the Obidi Action—the universal action of ToE—beginning with the Shannon entropy functional and the information‑geometric structure it induces. Starting from the continuous Shannon entropy of a probability density on a differentiable manifold, we promote the density to a dynamical entropic field $\phi$ via the identification $p(x) = e^{-\phi(x)}$. The resulting scalar functional serves as the potential term of an action. The kinetic term is furnished by the Fisher information metric, the natural Riemannian metric of information geometry, expressed through the gradient of \phi. Varying the resulting proto‑Obidi action yields the simplest form of the Master Entropic Equation, a nonlinear covariant field equation governing the pre‑geometric dynamics of the entropic field. We then show how the inclusion of curvature invariants built from the Fisher–Rao metric—through the process of curvature transfer—completes the proto‑action to the full Obidi Action, from which Einstein’s equations of general relativity emerge as thermodynamic identities in a coarse‑grained limit. The derivation establishes a direct logical chain from Shannon’s original formula to the dynamics of spacetime, rooting gravitation and field theory in the geometry of distinguishability.
+The Theory of Entropicity (ToE) elevates Shannon entropy from an epistemic measure to an ontological field whose dynamics underlie both quantum matter and classical spacetime. In this Letter we provide a rigorous, step‑by‑step derivation of the Obidi Action—the universal action of ToE—beginning with the Shannon entropy functional and the information‑geometric structure it induces. Starting from the continuous Shannon entropy of a probability density on a differentiable manifold, we promote the density to a dynamical entropic field $\phi$ via the identification $p(x) = e^{-\phi(x)}$. The resulting scalar functional serves as the potential term of an action. The kinetic term is furnished by the Fisher information metric, the natural Riemannian metric of information geometry, expressed through the gradient of $\phi$. Varying the resulting proto‑Obidi action yields the simplest form of the Master Entropic Equation, a nonlinear covariant field equation governing the pre‑geometric dynamics of the entropic field. We then show how the inclusion of curvature invariants built from the Fisher–Rao metric—through the process of curvature transfer—completes the proto‑action to the full Obidi Action, from which Einstein’s equations of general relativity emerge as thermodynamic identities in a coarse‑grained limit. The derivation establishes a direct logical chain from Shannon’s original formula to the dynamics of spacetime, rooting gravitation and field theory in the geometry of distinguishability.
 
 
 1. Introduction
 
 A deep conceptual divide has long separated information theory from fundamental physics. Shannon’s entropy,
 
-H = -\sum_i p_i \ln p_i,
+$H = -\sum_i p_i \ln p_i$,
 
 quantifies uncertainty in a probability distribution, while the Einstein–Hilbert action,
 
-S_{\rm EH} = \frac{1}{16\pi G} \int d^4x \sqrt{-g}\, R,
+$S_{\rm EH} = \frac{1}{16\pi G} \int d^4x \sqrt{-g}\, R$,
 
 encodes the dynamics of spacetime curvature. The Theory of Entropicity (ToE) [1, 2, 3] dissolves this divide by positing that entropy is ontological, not merely epistemic. In ToE, the probability distribution p(x) over a configuration manifold is not a state of knowledge but a real physical field—the entropic field \phi(x)—whose variations constitute the fundamental substance of the universe.
 

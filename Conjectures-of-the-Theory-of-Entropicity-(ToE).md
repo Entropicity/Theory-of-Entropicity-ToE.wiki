@@ -12,7 +12,7 @@ Premise: Physical laws and force interactions are derived from the underlying En
 Obidi’s Third Conjecture completes the hierarchical framework of the Theory of Entropicity (ToE) by defining the nature of the physical arena itself. [1] 
 
 ## 3. The Third Conjecture: 
-Emergent Geometry
+### Emergent Geometry
 
 **Statement:** Physical spacetime emerges from a deeper entropic-informational manifold. [1] 
 

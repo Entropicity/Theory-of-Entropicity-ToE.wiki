@@ -9,9 +9,9 @@ Premise: Entropy is the foundational universal field from which all reality, inc
 ## 2. Obidi's Second Conjecture (The Dynamical Pillar)
 Premise: Physical laws and force interactions are derived from the underlying Entropic Field, rendering phenomena like gravity as emergent. [1]
 
-## 3. Obidi’s Third Conjecture completes the hierarchical framework of the Theory of Entropicity (ToE) by defining the nature of the physical arena itself. [1] 
+Obidi’s Third Conjecture completes the hierarchical framework of the Theory of Entropicity (ToE) by defining the nature of the physical arena itself. [1] 
 
-### The Third Conjecture: 
+## 3. The Third Conjecture: 
 Emergent Geometry
 
 **Statement:** Physical spacetime emerges from a deeper entropic-informational manifold. [1] 
